@@ -5,6 +5,13 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "engines": {
+    "node": ">=25.9.0"
+  },
   "dependencies": {
     "typescript": "^5.1.5"
   }
